@@ -1,0 +1,36 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+}
+.avatar{
+    height: 50px;
+    border-radius: 50%;
+}
+.cart{
+    height: 50px;
+    
+
+}
+.heading{
+    color: green;
+}
+.left-head{
+    display: flex;
+}
+.sec-heading{
+    color:black
+   
+}
+.pera{
+    color:grey
+}
+.search{
+    height: 30px;
+}
+.search-bar{
+    font-size:   24px;
+}
+.sub{
+    border:width:
+    ztyle 
+}
